@@ -18,6 +18,4 @@ yarn.lock
 .yarn/
 
 # secrets and editor folders (restored)
-.env
-.env.local
-.vscode/
+config.bat
